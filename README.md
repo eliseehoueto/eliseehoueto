@@ -4,6 +4,16 @@
   <img src="https://komarev.com/ghpvc/?username=eliseehoueto&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
 </p>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e76a8&height=200&section=header&text=Élisée%20HOUETO&fontSize=70&animation=fadeIn&fontAlignY=35" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Fullstack+Architect+🚀;Mobile+%26+Web+Ecosystems;Hardware+Reverse+Engineering;Cloud+Solutions+Architect" alt="Typing SVG" />
+  </a>
+</p>
+
 ### Fullstack Architect | Mobile & Web Ecosystems 🚀
 *Building high-performance systems, from hardware reverse engineering to Cloud architectures.*
 
