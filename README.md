@@ -4,15 +4,18 @@
   <img src="https://komarev.com/ghpvc/?username=eliseehoueto&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e76a8&height=200&section=header&text=Élisée%20HOUETO&fontSize=70&animation=fadeIn&fontAlignY=35" />
-</p>
+<div align="center">
+  <!-- Animation du personnage -->
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0e76a8&height=120&section=header&text=%C3%89lis%C3%A9e%20HOUETO&fontSize=50&animation=fadeIn" width="100%" />
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Fullstack+Architect+🚀;Mobile+%26+Web+Ecosystems;Hardware+Reverse+Engineering;Cloud+Solutions+Architect" alt="Typing SVG" />
-  </a>
-</p>
+  <br />
+
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="120px">
+
+  <h2>Architecte Fullstack Passionné</h2>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+Scalable+Systems;IoT+%26+Reverse+Engineering;Cloud+Solutions+Expert" alt="Typing SVG" />
+</div>
 
 ### Fullstack Architect | Mobile & Web Ecosystems 🚀
 *Building high-performance systems, from hardware reverse engineering to Cloud architectures.*
@@ -65,6 +68,10 @@
 <p align="left">
 <a href="mailto:eliseehoueto@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://wa.me/2290167594332"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eliseehoueto/eliseehoueto/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
 
 ---
