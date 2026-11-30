@@ -1,8 +1,5 @@
 # # Hi there 👋, I'm Élisée HOUETO
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=eliseehoueto&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
-</p>
 
 <div align="center">
   <!-- Animation du personnage -->
